@@ -2,14 +2,6 @@
 
 Full-stack SaaS retention, churn driver intelligence, RFM segmentation, and 12-month INR (`₹`) MRR/LTV forecasting workbench built with **Python (FastAPI, Pandas, SciPy, Pydantic)**, **PostgreSQL**, and **React + Plotly**.
 
-## Visual Preview (Screenshots & Demo)
-
-> Drop your UI captures under `docs/assets/` so visitors and recruiters see the live interface immediately without running code:
-> * `docs/assets/cohortlens-overview.png` — Full-width dashboard, dataset window banner, and KPI strip
-> * `docs/assets/cohortlens-simulator-watchlist.png` — Interactive What-If INR revenue simulator and risk watchlist with retention playbooks
-
-![CohortLens Overview](docs/assets/cohortlens-overview.png)
-![CohortLens Simulator & Risk Watchlist](docs/assets/cohortlens-simulator-watchlist.png)
 
 ## Architecture Diagram
 
