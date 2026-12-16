@@ -1,0 +1,11 @@
+customer_id,cohort_month,month_index,plan_tier,active_users,cohort_size,mrr_usd,ab_variant,ab_converted,ab_total,recency_days,frequency_orders,monetary_usd
+CUST-1001,2026-07-01,0,Pro,120,120,11880,Control,42,400,6,8,1920
+CUST-1002,2026-07-01,1,Pro,102,120,10098,Control,42,400,12,7,1680
+CUST-1003,2026-07-01,2,Pro,89,120,8811,Treatment,58,400,4,10,2540
+CUST-1004,2026-08-01,0,Growth,150,150,7350,Control,39,380,19,5,1150
+CUST-1005,2026-08-01,1,Growth,124,150,6076,Treatment,54,380,8,9,2180
+CUST-1006,2026-09-01,0,Enterprise,45,45,13455,Control,18,160,3,12,5400
+CUST-1007,2026-09-01,1,Enterprise,41,45,12259,Treatment,27,160,2,14,7650
+CUST-1008,2026-10-01,0,Pro,180,180,17820,Control,46,420,28,4,890
+CUST-1009,2026-11-01,0,Growth,210,210,10290,Treatment,63,410,5,8,1990
+CUST-1010,2026-12-01,0,Pro,240,240,23760,Treatment,71,450,2,11,2840
