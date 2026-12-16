@@ -2,6 +2,11 @@
 
 Full-stack SaaS retention, churn driver intelligence, RFM segmentation, and 12-month INR (`₹`) MRR/LTV forecasting workbench built with **Python (FastAPI, Pandas, SciPy, Pydantic)**, **PostgreSQL**, and **React + Plotly**.
 
+## Live Demo
+
+- **Frontend Dashboard (Vercel):** (https://cohort-lens-nine.vercel.app/)
+- **Backend API & Docs (Render):** (https://cohortlens-backend.onrender.com)
+
 
 ## Architecture Diagram
 
